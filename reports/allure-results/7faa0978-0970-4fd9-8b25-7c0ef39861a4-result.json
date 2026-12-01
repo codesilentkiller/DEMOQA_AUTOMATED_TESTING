@@ -1,0 +1,1 @@
+{"name": "test_demo_intentional_failure", "status": "skipped", "start": 1796084425412, "stop": 1796084425412, "uuid": "288d06ce-c08b-4665-90ff-e96679165603", "testCaseId": "31335360469c9890db4365f9cfde591d", "fullName": "tests.test_failure_demo#test_demo_intentional_failure", "titlePath": ["tests", "test_failure_demo.py"]}

@@ -1,0 +1,11 @@
+case_id,first_name,last_name,email,gender,mobile,expected
+D01,Moses,Bangura,moses@gmail.com,1,0771234567,success
+D02,John,Doe,john.doe@gmail.com,1,0772345678,success
+D03,Jane,Doe,jane.doe,2,0773456789,invalid
+D04,Peter,Smith,,1,0774567890,success
+D05,Michael,12345,michael@gmail.com,1,0775678901,success
+D06,Mary,Kamara,mary@gmail.com,2,12345,invalid
+D07,,Conteh,sia@gmail.com,2,0776789012,invalid
+D08,Ibrahim,Sesay,ibrahim@,1,0777890123,invalid
+D09,Fatmata,Turay,fatmata@yahoo.com,2,0778901234,success
+D10,Alie,Kargbo,alie@mail,1,0779012345,invalid

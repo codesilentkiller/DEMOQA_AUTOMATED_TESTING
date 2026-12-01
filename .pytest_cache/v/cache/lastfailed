@@ -1,0 +1,4 @@
+{
+  "tests/test_failure_demo.py::test_demo_intentional_failure": true,
+  "tests/test_practice_form.py::test_pf08_data_driven[D09]": true
+}
